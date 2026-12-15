@@ -1,0 +1,11 @@
+HEAD
+streamlit
+langchain
+langchain-google-genai
+pandas
+streamlit
+langchain
+langchain-google-genai
+pandas
+
+pypdf
